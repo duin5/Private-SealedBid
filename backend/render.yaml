@@ -1,0 +1,10 @@
+version: 2
+build:
+  os: ubuntu-22
+  runtime: node
+  cache: dependencies
+  environment:
+    NODE_ENV: production
+  install: npm install
+  build: echo "No build step needed"
+  start: node src/index.js

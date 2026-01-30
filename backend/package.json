@@ -1,0 +1,24 @@
+{
+    "name": "sealed-auction-backend",
+    "version": "1.0.0",
+    "description": "Backend API for Sealed-Bid Auction metadata",
+    "main": "src/index.js",
+    "type": "module",
+    "scripts": {
+        "dev": "node src/index.js",
+        "start": "node src/index.js"
+    },
+    "keywords": [
+        "aleo",
+        "auction",
+        "api"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "sql.js": "^1.10.3",
+        "cors": "^2.8.5",
+        "dotenv": "^16.3.1"
+    }
+}
