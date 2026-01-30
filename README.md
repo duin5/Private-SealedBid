@@ -485,7 +485,7 @@ Continue to [Installation](#installation) section below.
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/sealed-bid-auction.git
+git clone https://github.com/duin5/Private-SealedBid
 cd sealed-bid-auction
 ```
 
